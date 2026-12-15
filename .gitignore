@@ -6,3 +6,5 @@ venv/
 .env
 .vscode/
 *.log
+data/raw/iqtaps/
+data/processed/iqtaps_csv/
